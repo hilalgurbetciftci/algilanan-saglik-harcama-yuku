@@ -1,0 +1,271 @@
+tur,grup,kategori,yil,yuzde,boyut
+Muayene-tedavi,Toplam,toplam,2022,100,Toplam
+Muayene-tedavi,Toplam,toplam,2025,100,Toplam
+Muayene-tedavi,Toplam,cok_yuk,2022,7.2668008073491555,Toplam
+Muayene-tedavi,Toplam,cok_yuk,2025,6.1181652592,Toplam
+Muayene-tedavi,Toplam,biraz_yuk,2022,36.05267300799944,Toplam
+Muayene-tedavi,Toplam,biraz_yuk,2025,50.19893563,Toplam
+Muayene-tedavi,Toplam,yuk_yok,2022,47.708554020532056,Toplam
+Muayene-tedavi,Toplam,yuk_yok,2025,40.942354768,Toplam
+Muayene-tedavi,Toplam,harcama_yok,2022,8.971972164119341,Toplam
+Muayene-tedavi,Toplam,harcama_yok,2025,2.740544343,Toplam
+Muayene-tedavi,Erkek,toplam,2022,100,Cinsiyet
+Muayene-tedavi,Erkek,toplam,2025,100,Cinsiyet
+Muayene-tedavi,Erkek,cok_yuk,2022,6.987289238947106,Cinsiyet
+Muayene-tedavi,Erkek,cok_yuk,2025,5.9021498493,Cinsiyet
+Muayene-tedavi,Erkek,biraz_yuk,2022,35.56633636446882,Cinsiyet
+Muayene-tedavi,Erkek,biraz_yuk,2025,49.809651044,Cinsiyet
+Muayene-tedavi,Erkek,yuk_yok,2022,47.93716361727951,Cinsiyet
+Muayene-tedavi,Erkek,yuk_yok,2025,41.208035464,Cinsiyet
+Muayene-tedavi,Erkek,harcama_yok,2022,9.509210779304576,Cinsiyet
+Muayene-tedavi,Erkek,harcama_yok,2025,3.0801636428,Cinsiyet
+Muayene-tedavi,Kadın,toplam,2022,99.99999999999999,Cinsiyet
+Muayene-tedavi,Kadın,toplam,2025,99.99999999999999,Cinsiyet
+Muayene-tedavi,Kadın,cok_yuk,2022,7.540596596228723,Cinsiyet
+Muayene-tedavi,Kadın,cok_yuk,2025,6.3295800244,Cinsiyet
+Muayene-tedavi,Kadın,biraz_yuk,2022,36.529064470928,Cinsiyet
+Muayene-tedavi,Kadın,biraz_yuk,2025,50.579929325,Cinsiyet
+Muayene-tedavi,Kadın,yuk_yok,2022,47.48461930024573,Cinsiyet
+Muayene-tedavi,Kadın,yuk_yok,2025,40.682332477,Cinsiyet
+Muayene-tedavi,Kadın,harcama_yok,2022,8.44571963259754,Cinsiyet
+Muayene-tedavi,Kadın,harcama_yok,2025,2.4081581741,Cinsiyet
+Muayene-tedavi,15-24,toplam,2022,100,Yaş
+Muayene-tedavi,15-24,toplam,2025,100,Yaş
+Muayene-tedavi,15-24,cok_yuk,2022,7.588216714049698,Yaş
+Muayene-tedavi,15-24,cok_yuk,2025,5.976486427,Yaş
+Muayene-tedavi,15-24,biraz_yuk,2022,37.83326211254877,Yaş
+Muayene-tedavi,15-24,biraz_yuk,2025,51.972147835,Yaş
+Muayene-tedavi,15-24,yuk_yok,2022,44.94733191391659,Yaş
+Muayene-tedavi,15-24,yuk_yok,2025,39.459226631,Yaş
+Muayene-tedavi,15-24,harcama_yok,2022,9.631189259484927,Yaş
+Muayene-tedavi,15-24,harcama_yok,2025,2.592139107,Yaş
+Muayene-tedavi,25-44,toplam,2022,99.99999999999999,Yaş
+Muayene-tedavi,25-44,toplam,2025,99.99999999999999,Yaş
+Muayene-tedavi,25-44,cok_yuk,2022,7.9068586807420385,Yaş
+Muayene-tedavi,25-44,cok_yuk,2025,6.4499487417,Yaş
+Muayene-tedavi,25-44,biraz_yuk,2022,35.72959252422771,Yaş
+Muayene-tedavi,25-44,biraz_yuk,2025,49.873035754,Yaş
+Muayene-tedavi,25-44,yuk_yok,2022,47.2007713924509,Yaş
+Muayene-tedavi,25-44,yuk_yok,2025,40.523869183,Yaş
+Muayene-tedavi,25-44,harcama_yok,2022,9.162777402579358,Yaş
+Muayene-tedavi,25-44,harcama_yok,2025,3.1531463207,Yaş
+Muayene-tedavi,45-64,toplam,2022,99.99999999999999,Yaş
+Muayene-tedavi,45-64,toplam,2025,99.99999999999999,Yaş
+Muayene-tedavi,45-64,cok_yuk,2022,6.555410749517239,Yaş
+Muayene-tedavi,45-64,cok_yuk,2025,5.9299080686,Yaş
+Muayene-tedavi,45-64,biraz_yuk,2022,35.565214962519356,Yaş
+Muayene-tedavi,45-64,biraz_yuk,2025,49.062032748,Yaş
+Muayene-tedavi,45-64,yuk_yok,2022,48.65454572718376,Yaş
+Muayene-tedavi,45-64,yuk_yok,2025,42.392207603,Yaş
+Muayene-tedavi,45-64,harcama_yok,2022,9.224828560779631,Yaş
+Muayene-tedavi,45-64,harcama_yok,2025,2.6158515806,Yaş
+Muayene-tedavi,65+,toplam,2022,100,Yaş
+Muayene-tedavi,65+,toplam,2025,100,Yaş
+Muayene-tedavi,65+,cok_yuk,2022,6.473531241052011,Yaş
+Muayene-tedavi,65+,cok_yuk,2025,5.8024015741,Yaş
+Muayene-tedavi,65+,biraz_yuk,2022,35.580565147415385,Yaş
+Muayene-tedavi,65+,biraz_yuk,2025,51.37783743,Yaş
+Muayene-tedavi,65+,yuk_yok,2022,51.07363178500554,Yaş
+Muayene-tedavi,65+,yuk_yok,2025,40.745896163,Yaş
+Muayene-tedavi,65+,harcama_yok,2022,6.872271826527075,Yaş
+Muayene-tedavi,65+,harcama_yok,2025,2.073864833,Yaş
+Muayene-tedavi,Risk altında,toplam,2022,100,AROPE
+Muayene-tedavi,Risk altında,toplam,2025,100,AROPE
+Muayene-tedavi,Risk altında,cok_yuk,2022,10.957854527381604,AROPE
+Muayene-tedavi,Risk altında,cok_yuk,2025,8.5957020685,AROPE
+Muayene-tedavi,Risk altında,biraz_yuk,2022,43.47278152565821,AROPE
+Muayene-tedavi,Risk altında,biraz_yuk,2025,60.070840977,AROPE
+Muayene-tedavi,Risk altında,yuk_yok,2022,35.96699934069727,AROPE
+Muayene-tedavi,Risk altında,yuk_yok,2025,29.275314232,AROPE
+Muayene-tedavi,Risk altında,harcama_yok,2022,9.602364606262928,AROPE
+Muayene-tedavi,Risk altında,harcama_yok,2025,2.0581427221,AROPE
+Muayene-tedavi,Risk altında değil,toplam,2022,100,AROPE
+Muayene-tedavi,Risk altında değil,toplam,2025,100,AROPE
+Muayene-tedavi,Risk altında değil,cok_yuk,2022,5.711496691717053,AROPE
+Muayene-tedavi,Risk altında değil,cok_yuk,2025,5.2765518379,AROPE
+Muayene-tedavi,Risk altında değil,biraz_yuk,2022,32.926052262042845,AROPE
+Muayene-tedavi,Risk altında değil,biraz_yuk,2025,46.845472624,AROPE
+Muayene-tedavi,Risk altında değil,yuk_yok,2022,52.65610816144656,AROPE
+Muayene-tedavi,Risk altında değil,yuk_yok,2025,44.905620971,AROPE
+Muayene-tedavi,Risk altında değil,harcama_yok,2022,8.706342884793546,AROPE
+Muayene-tedavi,Risk altında değil,harcama_yok,2025,2.9723545671,AROPE
+Diş,Toplam,toplam,2022,100,Toplam
+Diş,Toplam,toplam,2025,100,Toplam
+Diş,Toplam,cok_yuk,2022,5.451152966300459,Toplam
+Diş,Toplam,cok_yuk,2025,5.2921740997,Toplam
+Diş,Toplam,biraz_yuk,2022,25.790629132265973,Toplam
+Diş,Toplam,biraz_yuk,2025,37.215678023,Toplam
+Diş,Toplam,yuk_yok,2022,32.197957456332624,Toplam
+Diş,Toplam,yuk_yok,2025,28.866501716,Toplam
+Diş,Toplam,harcama_yok,2022,36.56026044510095,Toplam
+Diş,Toplam,harcama_yok,2025,28.625646162,Toplam
+Diş,Erkek,toplam,2022,100,Cinsiyet
+Diş,Erkek,toplam,2025,100,Cinsiyet
+Diş,Erkek,cok_yuk,2022,5.2568895465139835,Cinsiyet
+Diş,Erkek,cok_yuk,2025,5.148390803,Cinsiyet
+Diş,Erkek,biraz_yuk,2022,25.622705086705587,Cinsiyet
+Diş,Erkek,biraz_yuk,2025,37.071322112,Cinsiyet
+Diş,Erkek,yuk_yok,2022,32.45092813145701,Cinsiyet
+Diş,Erkek,yuk_yok,2025,29.185478163,Cinsiyet
+Diş,Erkek,harcama_yok,2022,36.66947723532342,Cinsiyet
+Diş,Erkek,harcama_yok,2025,28.594808921,Cinsiyet
+Diş,Kadın,toplam,2022,100,Cinsiyet
+Diş,Kadın,toplam,2025,100,Cinsiyet
+Diş,Kadın,cok_yuk,2022,5.641443858761996,Cinsiyet
+Diş,Kadın,cok_yuk,2025,5.4328951341,Cinsiyet
+Diş,Kadın,biraz_yuk,2022,25.955119262612236,Cinsiyet
+Diş,Kadın,biraz_yuk,2025,37.356959475,Cinsiyet
+Diş,Kadın,yuk_yok,2022,31.95015984224895,Cinsiyet
+Diş,Kadın,yuk_yok,2025,28.554318752,Cinsiyet
+Diş,Kadın,harcama_yok,2022,36.45327703637681,Cinsiyet
+Diş,Kadın,harcama_yok,2025,28.655826638,Cinsiyet
+Diş,15-24,toplam,2022,100,Yaş
+Diş,15-24,toplam,2025,100,Yaş
+Diş,15-24,cok_yuk,2022,6.111120818494888,Yaş
+Diş,15-24,cok_yuk,2025,5.6153720508,Yaş
+Diş,15-24,biraz_yuk,2022,29.166289555145383,Yaş
+Diş,15-24,biraz_yuk,2025,42.753245831,Yaş
+Diş,15-24,yuk_yok,2022,32.932143899987345,Yaş
+Diş,15-24,yuk_yok,2025,29.690196446,Yaş
+Diş,15-24,harcama_yok,2022,31.790445726372383,Yaş
+Diş,15-24,harcama_yok,2025,21.941185672,Yaş
+Diş,25-44,toplam,2022,100,Yaş
+Diş,25-44,toplam,2025,100,Yaş
+Diş,25-44,cok_yuk,2022,5.939856116916431,Yaş
+Diş,25-44,cok_yuk,2025,5.3807100413,Yaş
+Diş,25-44,biraz_yuk,2022,26.603904302384535,Yaş
+Diş,25-44,biraz_yuk,2025,37.771842738,Yaş
+Diş,25-44,yuk_yok,2022,34.48580546422092,Yaş
+Diş,25-44,yuk_yok,2025,31.157347312,Yaş
+Diş,25-44,harcama_yok,2022,32.97043411647812,Yaş
+Diş,25-44,harcama_yok,2025,25.690099909,Yaş
+Diş,45-64,toplam,2022,100,Yaş
+Diş,45-64,toplam,2025,100,Yaş
+Diş,45-64,cok_yuk,2022,5.248648869551068,Yaş
+Diş,45-64,cok_yuk,2025,5.5933668723,Yaş
+Diş,45-64,biraz_yuk,2022,24.990481855629746,Yaş
+Diş,45-64,biraz_yuk,2025,36.527571686,Yaş
+Diş,45-64,yuk_yok,2022,31.151854131819984,Yaş
+Diş,45-64,yuk_yok,2025,28.701351961,Yaş
+Diş,45-64,harcama_yok,2022,38.609015142999205,Yaş
+Diş,45-64,harcama_yok,2025,29.177709481,Yaş
+Diş,65+,toplam,2022,100,Yaş
+Diş,65+,toplam,2025,100,Yaş
+Diş,65+,cok_yuk,2022,3.4777395217278815,Yaş
+Diş,65+,cok_yuk,2025,3.991085214,Yaş
+Diş,65+,biraz_yuk,2022,20.284420844994987,Yaş
+Diş,65+,biraz_yuk,2025,30.344466172,Yaş
+Diş,65+,yuk_yok,2022,26.56586052428276,Yaş
+Diş,65+,yuk_yok,2025,21.968714447,Yaş
+Diş,65+,harcama_yok,2022,49.67197910899437,Yaş
+Diş,65+,harcama_yok,2025,43.695734167,Yaş
+Diş,Risk altında,toplam,2022,100,AROPE
+Diş,Risk altında,toplam,2025,100,AROPE
+Diş,Risk altında,cok_yuk,2022,7.479760524664962,AROPE
+Diş,Risk altında,cok_yuk,2025,6.1894612618,AROPE
+Diş,Risk altında,biraz_yuk,2022,30.55352660832084,AROPE
+Diş,Risk altında,biraz_yuk,2025,44.688846664,AROPE
+Diş,Risk altında,yuk_yok,2022,25.67594916736935,AROPE
+Diş,Risk altında,yuk_yok,2025,21.450268305,AROPE
+Diş,Risk altında,harcama_yok,2022,36.29076369964484,AROPE
+Diş,Risk altında,harcama_yok,2025,27.67142377,AROPE
+Diş,Risk altında değil,toplam,2022,100,AROPE
+Diş,Risk altında değil,toplam,2025,100,AROPE
+Diş,Risk altında değil,cok_yuk,2022,4.596355967258654,AROPE
+Diş,Risk altında değil,cok_yuk,2025,4.9873677633,AROPE
+Diş,Risk altında değil,biraz_yuk,2022,23.78368084279108,AROPE
+Diş,Risk altında değil,biraz_yuk,2025,34.677060229,AROPE
+Diş,Risk altında değil,yuk_yok,2022,34.94614455153709,AROPE
+Diş,Risk altında değil,yuk_yok,2025,31.385778745,AROPE
+Diş,Risk altında değil,harcama_yok,2022,36.67381863841318,AROPE
+Diş,Risk altında değil,harcama_yok,2025,28.949793262,AROPE
+İlaç,Toplam,toplam,2022,100,Toplam
+İlaç,Toplam,toplam,2025,100,Toplam
+İlaç,Toplam,cok_yuk,2022,5.866682918452164,Toplam
+İlaç,Toplam,cok_yuk,2025,5.0395425337,Toplam
+İlaç,Toplam,biraz_yuk,2022,37.311191527628054,Toplam
+İlaç,Toplam,biraz_yuk,2025,50.93676267,Toplam
+İlaç,Toplam,yuk_yok,2022,50.773732474157264,Toplam
+İlaç,Toplam,yuk_yok,2025,43.969069363,Toplam
+İlaç,Toplam,harcama_yok,2022,6.048393079762508,Toplam
+İlaç,Toplam,harcama_yok,2025,0.054625433,Toplam
+İlaç,Erkek,toplam,2022,100,Cinsiyet
+İlaç,Erkek,toplam,2025,100,Cinsiyet
+İlaç,Erkek,cok_yuk,2022,5.661967280766529,Cinsiyet
+İlaç,Erkek,cok_yuk,2025,4.8474959332,Cinsiyet
+İlaç,Erkek,biraz_yuk,2022,36.8012491094083,Cinsiyet
+İlaç,Erkek,biraz_yuk,2025,50.473876518,Cinsiyet
+İlaç,Erkek,yuk_yok,2022,51.129175117111735,Cinsiyet
+İlaç,Erkek,yuk_yok,2025,44.597170754,Cinsiyet
+İlaç,Erkek,harcama_yok,2022,6.407608492713428,Cinsiyet
+İlaç,Erkek,harcama_yok,2025,0.0814567943,Cinsiyet
+İlaç,Kadın,toplam,2022,100,Cinsiyet
+İlaç,Kadın,toplam,2025,100,Cinsiyet
+İlaç,Kadın,cok_yuk,2022,6.067212291302663,Cinsiyet
+İlaç,Kadın,cok_yuk,2025,5.2274989716,Cinsiyet
+İlaç,Kadın,biraz_yuk,2022,37.810706046750944,Cinsiyet
+İlaç,Kadın,biraz_yuk,2025,51.389790383,Cinsiyet
+İlaç,Kadın,yuk_yok,2022,50.42555833816167,Cinsiyet
+İlaç,Kadın,yuk_yok,2025,43.354345126,Cinsiyet
+İlaç,Kadın,harcama_yok,2022,5.696523323784723,Cinsiyet
+İlaç,Kadın,harcama_yok,2025,0.0283655196,Cinsiyet
+İlaç,15-24,toplam,2022,100,Yaş
+İlaç,15-24,toplam,2025,100,Yaş
+İlaç,15-24,cok_yuk,2022,6.953836051335218,Yaş
+İlaç,15-24,cok_yuk,2025,4.8772363116,Yaş
+İlaç,15-24,biraz_yuk,2022,38.81427448126553,Yaş
+İlaç,15-24,biraz_yuk,2025,52.779888978,Yaş
+İlaç,15-24,yuk_yok,2022,47.4357332685142,Yaş
+İlaç,15-24,yuk_yok,2025,42.327234655,Yaş
+İlaç,15-24,harcama_yok,2022,6.7961561988850585,Yaş
+İlaç,15-24,harcama_yok,2025,0.0156400547,Yaş
+İlaç,25-44,toplam,2022,100,Yaş
+İlaç,25-44,toplam,2025,100,Yaş
+İlaç,25-44,cok_yuk,2022,6.068921146115153,Yaş
+İlaç,25-44,cok_yuk,2025,4.984949562,Yaş
+İlaç,25-44,biraz_yuk,2022,36.85217480180648,Yaş
+İlaç,25-44,biraz_yuk,2025,50.370016008,Yaş
+İlaç,25-44,yuk_yok,2022,50.62952509231459,Yaş
+İlaç,25-44,yuk_yok,2025,44.592773663,Yaş
+İlaç,25-44,harcama_yok,2022,6.449378959763775,Yaş
+İlaç,25-44,harcama_yok,2025,0.0522607664,Yaş
+İlaç,45-64,toplam,2022,100,Yaş
+İlaç,45-64,toplam,2025,100,Yaş
+İlaç,45-64,cok_yuk,2022,5.308137842264322,Yaş
+İlaç,45-64,cok_yuk,2025,5.0301886837,Yaş
+İlaç,45-64,biraz_yuk,2022,36.48360247341318,Yaş
+İlaç,45-64,biraz_yuk,2025,49.713786542,Yaş
+İlaç,45-64,yuk_yok,2022,52.48030978861086,Yaş
+İlaç,45-64,yuk_yok,2025,45.176919709,Yaş
+İlaç,45-64,harcama_yok,2022,5.727949895711642,Yaş
+İlaç,45-64,harcama_yok,2025,0.0791050645,Yaş
+İlaç,65+,toplam,2022,100,Yaş
+İlaç,65+,toplam,2025,100,Yaş
+İlaç,65+,cok_yuk,2022,4.956531768500479,Yaş
+İlaç,65+,cok_yuk,2025,5.4098498803,Yaş
+İlaç,65+,biraz_yuk,2022,38.4215514579252,Yaş
+İlaç,65+,biraz_yuk,2025,52.873339486,Yaş
+İlaç,65+,yuk_yok,2022,52.13935392515749,Yaş
+İlaç,65+,yuk_yok,2025,41.66102265,Yaş
+İlaç,65+,harcama_yok,2022,4.482562848416835,Yaş
+İlaç,65+,harcama_yok,2025,0.0557879832,Yaş
+İlaç,Risk altında,toplam,2022,100.00000000000004,AROPE
+İlaç,Risk altında,toplam,2025,100.00000000000004,AROPE
+İlaç,Risk altında,cok_yuk,2022,9.76965541775999,AROPE
+İlaç,Risk altında,cok_yuk,2025,8.0173587821,AROPE
+İlaç,Risk altında,biraz_yuk,2022,46.69402359296227,AROPE
+İlaç,Risk altında,biraz_yuk,2025,62.573974635,AROPE
+İlaç,Risk altında,yuk_yok,2022,36.641226668198826,AROPE
+İlaç,Risk altında,yuk_yok,2025,29.306053051,AROPE
+İlaç,Risk altında,harcama_yok,2022,6.895094321078911,AROPE
+İlaç,Risk altında,harcama_yok,2025,0.1026135325,AROPE
+İlaç,Risk altında değil,toplam,2022,100,AROPE
+İlaç,Risk altında değil,toplam,2025,100,AROPE
+İlaç,Risk altında değil,cok_yuk,2022,4.222082332566746,AROPE
+İlaç,Risk altında değil,cok_yuk,2025,4.0279853648,AROPE
+İlaç,Risk altında değil,biraz_yuk,2022,33.35753540664598,AROPE
+İlaç,Risk altında değil,biraz_yuk,2025,46.983629163,AROPE
+İlaç,Risk altında değil,yuk_yok,2022,56.72876478161787,AROPE
+İlaç,Risk altında değil,yuk_yok,2025,48.950061484,AROPE
+İlaç,Risk altında değil,harcama_yok,2022,5.691617479169416,AROPE
+İlaç,Risk altında değil,harcama_yok,2025,0.0383239885,AROPE
